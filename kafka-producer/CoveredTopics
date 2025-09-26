@@ -1,0 +1,15 @@
+
+For a robust Kafka producer, you should cover:
+
+Basic sends (with/without keys)
+Batching & linger configuration
+Acknowledgments and retries
+Error handling & dead-letter queues
+Transactions & exactly-once semantics
+Serialization & schema compatibility
+Compression
+Partitioning & ordering guarantees
+Idempotence
+Metrics & monitoring
+Proper shutdown
+High-load/backpressure handling
